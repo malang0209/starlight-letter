@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle at bottom, #0b1d3a, #000);
+  color: #fff;
+  font-family: "Pretendard", "Apple SD Gothic Neo", sans-serif;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.main-image {
+  width: 100%;
+  border-radius: 16px;
+  margin: 40px 0;
+  opacity: 0;
+}
+
+.fade-in {
+  animation: fadeIn 3s ease forwards;
+}
+
+.delay {
+  animation-delay: 2s;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.letter {
+  white-space: pre-line;
+  font-size: 17px;
+  line-height: 1.9;
+  margin: 40px 0;
+}
+
+/* 별 */
+.stars::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, white, transparent),
+    radial-gradient(1px 1px at 80% 20%, white, transparent),
+    radial-gradient(1px 1px at 50% 80%, white, transparent),
+    radial-gradient(1px 1px at 70% 60%, white, transparent),
+    radial-gradient(1px 1px at 10% 90%, white, transparent);
+  animation: twinkle 4s infinite alternate;
+  z-index: -1;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.4; }
+  to { opacity: 0.8; }
+}
